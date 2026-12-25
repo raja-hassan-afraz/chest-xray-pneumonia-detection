@@ -60,9 +60,9 @@ jupyter notebook chest_xray_pneumonia.ipynb
 - The images are small, so fine detail is lost.
 - The data comes from one source, and there is no test on another hospital's images.
 
-## Use of AI
+## Who did what
 
-The code and this README were written with Claude, an AI assistant. Raja Hassan Afraz ran the training and testing.
+I trained and tested both models on Google Colab. The code and this README were written with Claude, an AI assistant.
 
 ## References
 
