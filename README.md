@@ -62,7 +62,8 @@ jupyter notebook chest_xray_pneumonia.ipynb
 
 ## Who did what
 
-I trained and tested both models on Google Colab. The code and this README were written with Claude, an AI assistant.
+- **Training and testing:** Raja Hassan Afraz, on Google Colab
+- **Code and README:** written with Claude, an AI assistant
 
 ## References
 
