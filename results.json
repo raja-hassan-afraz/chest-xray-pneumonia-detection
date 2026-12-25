@@ -1,0 +1,25 @@
+{
+  "small_cnn": {
+    "auc": 0.928,
+    "accuracy": 0.8205,
+    "sensitivity": 0.9615,
+    "specificity": 0.5855,
+    "missed_pneumonia": 15,
+    "false_alarms": 97
+  },
+  "resnet18": {
+    "auc": 0.9798,
+    "accuracy": 0.9071,
+    "sensitivity": 0.9974,
+    "specificity": 0.7564,
+    "missed_pneumonia": 1,
+    "false_alarms": 57
+  },
+  "settings": {
+    "seed": 42,
+    "size": 128,
+    "epochs": 8,
+    "batch": 64,
+    "pretrained": true
+  }
+}
